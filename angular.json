@@ -24,9 +24,8 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "allowedCommonJsDependencies": ["leaflet"],
+            "styles": ["src/styles.css"]
           },
           "configurations": {
             "production": {

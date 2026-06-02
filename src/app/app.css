@@ -1,0 +1,43 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+.map-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.control-panel {
+  scrollbar-color: rgba(251, 146, 60, 0.65) rgba(28, 25, 23, 0.72);
+}
+
+:host ::ng-deep .leaflet-container {
+  min-height: 100%;
+  background: #64745f;
+  font-family: inherit;
+}
+
+:host ::ng-deep .leaflet-control-attribution,
+:host ::ng-deep .leaflet-control-zoom a {
+  color: #292524;
+}
+
+:host ::ng-deep .leaflet-overlay-pane path {
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 1023px) {
+  .map-canvas {
+    position: relative;
+  }
+}
